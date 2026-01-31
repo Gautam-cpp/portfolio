@@ -4,8 +4,10 @@ import Image from "next/image";
 import { Menu } from "@/components/ui/navbar-menu";
 import { Navbar } from "@/components/navbar";
 import Hero from "@/components/Hero";
+import WorkExperience from "@/components/WorkExperience";
 import { MyWorld } from "@/components/MyWorld";
 import Projects from "@/components/Projects";
+import { TracingBeam } from "@/components/ui/tracing-beam";
 
 export default function Home() {
   return (
@@ -13,6 +15,7 @@ export default function Home() {
       <Navbar className="top-2" />
       <Hero />
       <MyWorld />
+      <WorkExperience />
       <Projects />
     </>
   );
