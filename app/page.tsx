@@ -8,6 +8,7 @@ import WorkExperience from "@/components/WorkExperience";
 import { MyWorld } from "@/components/MyWorld";
 import Projects from "@/components/Projects";
 import { TracingBeam } from "@/components/ui/tracing-beam";
+import Contact from "@/components/Contact";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <MyWorld />
       <WorkExperience />
       <Projects />
+      <Contact />
     </>
   );
 }
