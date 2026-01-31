@@ -24,7 +24,7 @@ export default function Hero() {
                 <div className="flex items-center gap-3 text-lg text-neutral-600 dark:text-neutral-400 mb-12">
                     <LayoutTextFlip
                         text="Hello, I'm Gautam Prajapat"
-                        words={["Full Stack Developer", "Web Developer", "UI/UX Designer", "Freelancer"]}
+                        words={["Full Stack Developer", "Traveler", "Photographer", "Freelancer"]}
                     />
                 </div>
 

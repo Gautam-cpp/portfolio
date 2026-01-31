@@ -45,13 +45,13 @@ export function MyWorld() {
 
     return (
         <section className="relative w-full pb-10 text-neutral-900 dark:text-white transition-colors overflow-hidden">
-            <div className="container relative z-10 mx-auto px-4 max-w-6xl">
-                <div className="flex items-center justify-center gap-2 mb-16">
+            <div className="container relative z-10 mx-auto px-4 max-w-7xl">
+                <div className="flex items-center justify-center gap-2 mb-10">
                     <Globe className="w-6 h-6 text-purple-600 dark:text-purple-500" />
                     <h2 className="text-3xl font-bold">My <span className="text-purple-600 dark:text-purple-500">World</span></h2>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-30">
                     {/* Card 1: Profile */}
                     <div className="relative group overflow-hidden rounded-3xl bg-amber-400 h-[450px] flex items-center justify-center shadow-xl">
                         <div className="absolute inset-0 bg-gradient-to-tr from-amber-500/20 to-transparent pointer-events-none" />
@@ -89,7 +89,7 @@ export function MyWorld() {
                             className="absolute inset-0 m-auto opacity-90 bg-white dark:bg-black"
                         />
 
-                        <div className="absolute bottom-8 text-xs text-neutral-500 font-mono">
+                        <div className="absolute bottom-8 text-xs text-gray-800 dark:text-gray-200 font-mono">
                             {mounted && new Date().toLocaleTimeString('en-US', { weekday: 'long', hour12: false })} IST
                         </div>
                     </div>

@@ -5,6 +5,7 @@ import { Menu } from "@/components/ui/navbar-menu";
 import { Navbar } from "@/components/navbar";
 import Hero from "@/components/Hero";
 import { MyWorld } from "@/components/MyWorld";
+import Projects from "@/components/Projects";
 
 export default function Home() {
   return (
@@ -12,6 +13,7 @@ export default function Home() {
       <Navbar className="top-2" />
       <Hero />
       <MyWorld />
+      <Projects />
     </>
   );
 }
