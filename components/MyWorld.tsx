@@ -44,16 +44,16 @@ export function MyWorld() {
     }, []);
 
     return (
-        <section className="relative w-full pb-10 text-neutral-900 dark:text-white transition-colors overflow-hidden">
+        <section id="about" className="relative w-full pb-10 text-neutral-900 dark:text-white transition-colors overflow-hidden">
             <div className="container relative z-10 mx-auto px-4 max-w-7xl">
                 <div className="flex items-center justify-center gap-2 mb-10">
                     <Globe className="w-6 h-6 text-purple-600 dark:text-purple-500" />
                     <h2 className="text-3xl font-bold">My <span className="text-purple-600 dark:text-purple-500">World</span></h2>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-30">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-20">
                     {/* Card 1: Profile */}
-                    <div className="relative group overflow-hidden rounded-3xl bg-amber-400 h-[450px] flex items-center justify-center shadow-xl">
+                    <div className="relative group overflow-hidden rounded-3xl bg-amber-400 h-[400px] md:h-[450px] flex items-center justify-center shadow-xl">
                         <div className="absolute inset-0 bg-gradient-to-tr from-amber-500/20 to-transparent pointer-events-none" />
 
                         <div className="relative z-10 transform transition-transform duration-500 group-hover:scale-105">
@@ -71,7 +71,7 @@ export function MyWorld() {
                     </div>
 
                     {/* Card 2: Globe */}
-                    <div className="relative overflow-hidden rounded-3xl bg-black border border-neutral-200 dark:border-white/10 h-[450px] flex flex-col items-center justify-center p-6 shadow-xl">
+                    <div className="relative overflow-hidden rounded-3xl bg-black border border-neutral-200 dark:border-white/10 h-[400px] md:h-[450px] flex flex-col items-center justify-center p-6 shadow-xl">
                         <div className="absolute top-8 left-8 z-10 flex flex-col">
                             <div className="flex items-center gap-2 text-blue-400 mb-2">
                                 <span className="relative flex h-2 w-2">
@@ -95,7 +95,7 @@ export function MyWorld() {
                     </div>
 
                     {/* Card 3: Socials */}
-                    <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-rose-500 to-rose-400 h-[450px] flex flex-col items-center justify-center p-8 shadow-xl">
+                    <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-rose-500 to-rose-400 h-[400px] md:h-[450px] flex flex-col items-center justify-center p-8 shadow-xl">
                         <h3 className="text-2xl font-bold text-white mb-10">Find Me Here</h3>
                         <div className="grid grid-cols-2 gap-6 w-full max-w-[280px]">
                             <SocialLink href="https://github.com" icon={<Github className="w-8 h-8" />} />

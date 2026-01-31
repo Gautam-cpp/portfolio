@@ -1,6 +1,7 @@
 "use client";
 import React, { useState, useEffect } from "react";
-import { HoveredLink, Menu, MenuItem, ProductItem } from "@/components/ui/navbar-menu";
+import Link from "next/link";
+import { Menu, MenuItem, ProductItem } from "@/components/ui/navbar-menu";
 import { cn } from "@/lib/utils";
 
 import { Moon, Sun } from "lucide-react"
@@ -22,22 +23,19 @@ export function Navbar({ className }: { className?: string }) {
             className={cn("fixed top-10 inset-x-0 max-w-2xl mx-auto z-50", className)}
         >
             <Menu setActive={setActive}>
-                <MenuItem setActive={setActive} active={active} item="Services">
-                    <div className="flex flex-col space-y-4 text-sm">
-                        <HoveredLink href="/web-dev">Web Development</HoveredLink>
-                        <HoveredLink href="/interface-design">Interface Design</HoveredLink>
-                        <HoveredLink href="/seo">Search Engine Optimization</HoveredLink>
-                        <HoveredLink href="/branding">Branding</HoveredLink>
-                    </div>
-                </MenuItem>
-                <MenuItem setActive={setActive} active={active} item="Pricing">
-                    <div className="flex flex-col space-y-4 text-sm">
-                        <HoveredLink href="/hobby">Hobby</HoveredLink>
-                        <HoveredLink href="/individual">Individual</HoveredLink>
-                        <HoveredLink href="/team">Team</HoveredLink>
-                        <HoveredLink href="/enterprise">Enterprise</HoveredLink>
-                    </div>
-                </MenuItem>
+                <Link href="#home" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                    Home
+                </Link>
+                <Link href="#about" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                    About
+                </Link>
+                <Link href="#experience" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                    Experience
+                </Link>
+                <Link href="#projects" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                    Projects
+                </Link>
+
                 <MenuItem setActive={setActive} active={active} item="Resume">
                     <div className="  text-sm pl-2">
                         <ProductItem

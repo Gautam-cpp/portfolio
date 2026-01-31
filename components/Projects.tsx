@@ -55,7 +55,7 @@ const PROJECTS = [
 
 export default function Projects() {
   return (
-    <section className="flex flex-col justify-center items-center text-neutral-900 dark:text-neutral-100 py-6 sm:py-16">
+    <section id="projects" className="flex flex-col justify-center items-center text-neutral-900 dark:text-neutral-100 py-10 sm:py-16">
       {/* Section Heading */}
       <h4
         className="text-[15px] text-center text-neutral-500 dark:text-neutral-400 font-medium"
@@ -71,7 +71,7 @@ export default function Projects() {
         Projects
       </h2>
 
-      <div className="px-4 lg:w-4xl" style={{ opacity: 1, transform: "none" }}>
+      <div className="px-4 lg:w-4xl max-w-full" style={{ opacity: 1, transform: "none" }}>
         {PROJECTS.map((project, index) => (
           <div
             key={index}

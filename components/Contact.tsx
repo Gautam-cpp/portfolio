@@ -59,7 +59,7 @@ export default function Contact() {
     }, []);
 
     return (
-        <section id="contact" className="py-20 bg-background text-foreground overflow-hidden">
+        <section id="contact" className="py-10 md:py-20 bg-background text-foreground overflow-hidden">
             {/* Header */}
             <motion.div
                 initial={{ opacity: 0, y: 20 }}
@@ -82,9 +82,7 @@ export default function Contact() {
                     className="space-y-8"
                 >
                     <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-md leading-relaxed">
-                        I'm currently looking for internships and new opportunities.
-                        Whether you have a question or just want to say hi, feel free to
-                        reach out.
+                        I'm Gautam - a full-stack developer, freelancer & problem solver. Thanks for checking out my site!
                     </p>
 
                     <div className="space-y-6">

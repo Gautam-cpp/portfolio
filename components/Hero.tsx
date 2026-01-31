@@ -4,10 +4,10 @@ import { LayoutTextFlip } from "./ui/layout-text-flip";
 
 export default function Hero() {
     return (
-        <div className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden">
+        <div id="home" className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden">
             <BackgroundRippleEffect />
 
-            <div className="z-10 flex flex-col items-center justify-center text-center px-4 mt-20">
+            <div className="z-10 flex flex-col items-center justify-center text-center px-4 mt-10 md:mt-20">
                 {/* Upcoming Badge */}
                 <div className="inline-flex items-center gap-2 rounded-full border border-neutral-200 dark:border-white/10 bg-white/50 dark:bg-white/5 py-1 px-3 text-sm text-neutral-600 dark:text-neutral-400 backdrop-blur-md mb-8 ring-1 ring-black/5 dark:ring-white/10 shadow-sm">
                     <span>Open to work</span>
@@ -15,13 +15,13 @@ export default function Hero() {
                 </div>
 
                 {/* Main Heading */}
-                <h1 className="max-w-4xl text-5xl md:text-7xl font-light tracking-tight text-neutral-900 dark:text-white mb-8" style={{ fontFamily: 'var(--font-playfair)' }}>
+                <h1 className="max-w-4xl text-4xl md:text-7xl font-light tracking-tight text-neutral-900 dark:text-white mb-8" style={{ fontFamily: 'var(--font-playfair)' }}>
                     I help founders turn ideas <br />
                     into seamless <span className="italic font-normal">digital experiences</span>
                 </h1>
 
                 {/* Sub-headline with Avatar */}
-                <div className="flex items-center gap-3 text-lg text-neutral-600 dark:text-neutral-400 mb-12">
+                <div className="flex flex-col md:flex-row items-center gap-3 text-lg text-neutral-600 dark:text-neutral-400 mb-12">
                     <LayoutTextFlip
                         text="Hello, I'm Gautam Prajapat"
                         words={["Full Stack Developer", "Traveler", "Photographer", "Freelancer"]}

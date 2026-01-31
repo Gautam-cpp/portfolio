@@ -2,60 +2,60 @@ import { Calendar, MapPin, Github, ExternalLink } from "lucide-react";
 
 const WORK_EXPERIENCE = [
     {
-  role: "Full-Stack Engineer(startup)",
-  company: "WebiBook",
-  period: "2026 - Present",
-  location: "Remote",
-  description: [
-    "Contributed to an AI-powered live-learning discovery platform",
-    "Designed scalable data models for webinars, bookings, tagging, and curated collections using PostgreSQL.",
-    "Built server-rendered pages with optimized data fetching for performance.",
-    "Developed admin dashboards and implemented authentication with role-based access using NextAuth.",
-  ],
-  techStack: [
-    "Next.js",
-    "React",
-    "Prisma",
-    "PostgreSQL",
-    "NextAuth",
-    "Redis",
-    
-  ],
-  links: {
-    github: "#",
-    live: "#",
-  },
-}
-,
+        role: "Full-Stack Engineer(startup)",
+        company: "WebiBook",
+        period: "2026 - Present",
+        location: "Remote",
+        description: [
+            "Contributed to an AI-powered live-learning discovery platform",
+            "Designed scalable data models for webinars, bookings, tagging, and curated collections using PostgreSQL.",
+            "Built server-rendered pages with optimized data fetching for performance.",
+            "Developed admin dashboards and implemented authentication with role-based access using NextAuth.",
+        ],
+        techStack: [
+            "Next.js",
+            "React",
+            "Prisma",
+            "PostgreSQL",
+            "NextAuth",
+            "Redis",
+
+        ],
+        links: {
+            github: "#",
+            live: "#",
+        },
+    }
+    ,
     {
-  role: "Web Development Intern",
-  company: "Calyirex Technology",
-  period: "Jun 2025 - Jul 2025",
-  location: "Hyderabad, India",
-  description: [
-    "Built an AI-powered WhatsApp chat analyzer using NLP for sentiment analysis, interaction patterns, and conversation insights.",
-    "Implemented semantic search with vector embeddings and PostgreSQL full-text search for contextual message discovery.",
-    "Processed 10,000+ messages per upload with optimized bulk pipelines and participant-level analytics.",
-  ],
-  techStack: [
-    "FastAPI",
-    "PostgreSQL",
-    "Python",
-    "NLP",
-    "Vector Embeddings",
-    "Docker",
-  ],
-  links: {
-    github: "#",
-    live: "#",
-  },
-}
+        role: "Web Development Intern",
+        company: "Calyirex Technology",
+        period: "Jun 2025 - Jul 2025",
+        location: "Hyderabad, India",
+        description: [
+            "Built an AI-powered WhatsApp chat analyzer using NLP for sentiment analysis, interaction patterns, and conversation insights.",
+            "Implemented semantic search with vector embeddings and PostgreSQL full-text search for contextual message discovery.",
+            "Processed 10,000+ messages per upload with optimized bulk pipelines and participant-level analytics.",
+        ],
+        techStack: [
+            "FastAPI",
+            "PostgreSQL",
+            "Python",
+            "NLP",
+            "Vector Embeddings",
+            "Docker",
+        ],
+        links: {
+            github: "#",
+            live: "#",
+        },
+    }
 
 ];
 
 export default function WorkExperience() {
     return (
-        <section className="flex flex-col justify-center items-center py-10 sm:py-20">
+        <section id="experience" className="flex flex-col justify-center items-center py-10 sm:py-20">
             {/* Section Heading */}
             <h4
                 className="text-[15px] text-center text-neutral-500 dark:text-neutral-400 font-medium tracking-widest uppercase mb-2"
@@ -72,19 +72,19 @@ export default function WorkExperience() {
 
             <div className="relative w-full max-w-4xl px-4">
                 {/* Vertical Timeline Line */}
-                <div className="absolute left-8 top-0 bottom-0 w-[2px] bg-neutral-200 dark:bg-neutral-800 rounded-full" />
+                <div className="absolute left-4 md:left-8 top-0 bottom-0 w-[2px] bg-neutral-200 dark:bg-neutral-800 rounded-full" />
 
                 <div className="space-y-12">
                     {WORK_EXPERIENCE.map((job, index) => (
                         <div key={index} className="relative flex gap-8">
 
                             {/* Timeline Dot */}
-                            <div className="absolute left-[9px] top-0 z-10">
+                            <div className="absolute left-[5px] md:left-[9px] top-0 z-10">
                                 <div className="h-4 w-4 bg-white dark:bg-neutral-950 rounded-full border-2 border-blue-600 shadow-sm" />
                             </div>
 
                             {/* Content Card */}
-                            <div className="flex-1 pl-12">
+                            <div className="flex-1 pl-8 md:pl-12">
                                 <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow relative z-0">
 
                                     {/* Header: Role & Company */}
