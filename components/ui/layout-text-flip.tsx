@@ -26,14 +26,27 @@ export const LayoutTextFlip = ({
     <>
       <motion.span
         layoutId="subtext"
-        className="text-2xl font-bold tracking-tight drop-shadow-lg md:text-4xl"
+        className="text-2xl font-bold text-neutral-600 dark:text-neutral-400 tracking-tight drop-shadow-lg"
       >
         {text}
       </motion.span>
 
+      <motion.span className="relative h-14 w-28 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10 mx-2">
+        <img
+          src="/image.png"
+          alt="Gautam Prajapat"
+          className="h-full w-full object-cover"
+        />
+      </motion.span>
+
+      <motion.span
+        className="text-2xl font-bold text-neutral-600 dark:text-neutral-400 tracking-tight drop-shadow-lg"
+      >
+        a
+      </motion.span>
       <motion.span
         layout
-        className="relative w-fit overflow-hidden rounded-md border border-transparent bg-white px-4 py-2 font-sans text-2xl font-bold tracking-tight text-black shadow-sm ring shadow-black/10 ring-black/10 drop-shadow-lg md:text-4xl dark:bg-neutral-900 dark:text-white dark:shadow-sm dark:ring-1 dark:shadow-white/10 dark:ring-white/10"
+        className="relative w-fit overflow-hidden rounded-md border border-transparent bg-white px-4 py-2 font-sans text-2xl text-neutral-600 tracking-tight text-black shadow-sm ring shadow-black/10 ring-black/10 drop-shadow-lg dark:bg-neutral-900 dark:text-white dark:shadow-sm dark:ring-1 dark:shadow-white/10 dark:ring-white/10 ml-2"
       >
         <AnimatePresence mode="popLayout">
           <motion.span
