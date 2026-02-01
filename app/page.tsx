@@ -9,11 +9,13 @@ import { MyWorld } from "@/components/MyWorld";
 import Projects from "@/components/Projects";
 import { TracingBeam } from "@/components/ui/tracing-beam";
 import Contact from "@/components/Contact";
+import { BrandLogo } from "@/components/ui/brand-logo";
 
 export default function Home() {
   return (
     <>
       <Navbar className="top-2" />
+      <BrandLogo />
       <Hero />
       <MyWorld />
       <WorkExperience />
