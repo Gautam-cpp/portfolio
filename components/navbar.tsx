@@ -37,7 +37,7 @@ export function Navbar({ className }: { className?: string }) {
                 </Link>
 
                 <MenuItem setActive={setActive} active={active} item="Resume">
-                    <div className="  text-sm pl-2">
+                    <div className="  text-sm grid grid-cols-1 pl-2">
                         <ProductItem
                             title=""
                             href="/resume"

@@ -98,10 +98,10 @@ export function MyWorld() {
                     <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-rose-500 to-rose-400 h-[400px] md:h-[450px] flex flex-col items-center justify-center p-8 shadow-xl">
                         <h3 className="text-2xl font-bold text-white mb-10">Find Me Here</h3>
                         <div className="grid grid-cols-2 gap-6 w-full max-w-[280px]">
-                            <SocialLink href="https://github.com" icon={<Github className="w-8 h-8" />} />
-                            <SocialLink href="https://instagram.com" icon={<Instagram className="w-8 h-8" />} />
-                            <SocialLink href="https://linkedin.com" icon={<Linkedin className="w-8 h-8" />} />
-                            <SocialLink href="https://youtube.com" icon={<Youtube className="w-8 h-8" />} />
+                            <SocialLink href="https://github.com/gautam-cpp" icon={<Github className="w-8 h-8" />} />
+                            {/* <SocialLink href="https://instagram.com/gautamcpp" icon={<Instagram className="w-8 h-8" />} /> */}
+                            <SocialLink href="https://linkedin.com/in/gautam11-cpp" icon={<Linkedin className="w-8 h-8" />} />
+                            {/* <SocialLink href="https://youtube.com/@gautamcpp" icon={<Youtube className="w-8 h-8" />} /> */}
                         </div>
                     </div>
                 </div>
