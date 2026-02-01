@@ -31,62 +31,12 @@ export const LayoutTextFlip = ({
         {text}
       </motion.span>
 
-      <motion.span
-        className="relative h-14 w-28 rounded-full border border-neutral-200 dark:border-white/10 mx-2 flex items-center justify-center"
-        initial="initial"
-        whileHover="hover"
-      >
-        <motion.div
-          variants={{
-            hover: {
-              rotate: [0, -5, 5, -5, 5, 0],
-              transition: {
-                duration: 1.0,
-              }
-            }
-          }}
-          className="h-full w-full overflow-hidden rounded-full"
-        >
-          <img
-            src="/image.png"
-            alt="Gautam Prajapat"
-            className="h-full w-full object-cover"
-          />
-
-        
-        </motion.div>
-
-        
-
-        <motion.span
-          variants={{
-            initial: { opacity: 0, x: 10, rotate: 0 },
-            hover: {
-              opacity: 1,
-              x: -28,
-              rotate: [0, 14, -8, 14, -4, 10, 0, 0],
-              transition: {
-                x: { duration: 0.2 },
-                rotate: {
-                  duration: 2,
-                  ease: "easeInOut",
-                  repeat: Infinity,
-                  repeatDelay: 0.5
-                }
-              }
-            }
-          }}
-          className="absolute left-2 text-2xl pointer-events-none origin-bottom-right"
-        >
-          👋
-        </motion.span>
-      </motion.span>
-
-      <motion.span
-       
-        className="text-2xl font-bold text-neutral-600 dark:text-neutral-400 tracking-tight drop-shadow-lg"
-      >
-        a
+      <motion.span className="relative h-14 w-28 overflow-hidden rounded-full border border-neutral-200 dark:border-white/10 mx-2">
+        <img
+          src="/image.png"
+          alt="Gautam Prajapat"
+          className="h-full w-full object-cover"
+        />
       </motion.span>
 
 

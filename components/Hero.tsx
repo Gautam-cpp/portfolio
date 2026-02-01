@@ -16,17 +16,24 @@ export default function Hero() {
 
                 {/* Main Heading */}
                 <h1 className="max-w-4xl text-4xl md:text-7xl font-light tracking-tight text-neutral-900 dark:text-white mb-8" style={{ fontFamily: 'var(--font-playfair)' }}>
-                    I help founders turn ideas <br />
-                    into seamless <span className="italic font-normal">digital experiences</span>
+                    {/* I help founders turn ideas <br /> */}
+                    Design.   
+                   <span className="italic font-normal"> Code. </span>
+                   Deploy.
                 </h1>
 
                 {/* Sub-headline with Avatar */}
-                <div className="flex flex-col md:flex-row items-center gap-3 text-lg text-neutral-600 dark:text-neutral-400 mb-12">
+                <div className="flex flex-col md:flex-row items-center gap-3 text-lg text-neutral-600 dark:text-neutral-400 mb-8">
                     <LayoutTextFlip
                         text="Hello, I'm Gautam Prajapat"
                         words={["Full Stack Developer", "Traveler", "Photographer", "Freelancer"]}
                     />
                 </div>
+
+                <h6 className="max-w-4xl md:text-4xl font-light tracking-tight text-neutral-900 dark:text-white mb-8" style={{ fontFamily: 'var(--font-playfair)' }}>
+                    {/* I help founders turn ideas <br /> */}
+                    I turn ambitious ideas into seamless digital products.
+                </h6>
 
                 {/* Action Buttons */}
                 <div className="flex flex-col sm:flex-row items-center gap-6">
