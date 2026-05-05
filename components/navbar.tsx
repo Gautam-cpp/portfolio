@@ -20,19 +20,19 @@ export function Navbar({ className }: { className?: string }) {
 
     return (
         <div
-            className={cn("fixed top-10 inset-x-0 max-w-2xl mx-auto z-50", className)}
+            className={cn("fixed top-4 md:top-10 left-16 right-2 md:inset-x-0 max-w-2xl mx-auto z-50", className)}
         >
             <Menu setActive={setActive}>
-                <Link href="#home" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                <Link href="#home" className="text-xs sm:text-sm md:text-base cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
                     Home
                 </Link>
-                <Link href="#about" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                <Link href="#about" className="text-xs sm:text-sm md:text-base cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
                     About
                 </Link>
-                <Link href="#experience" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                <Link href="#experience" className="text-xs sm:text-sm md:text-base cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
                     Experience
                 </Link>
-                <Link href="#projects" className="cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
+                <Link href="#projects" className="text-xs sm:text-sm md:text-base cursor-pointer text-black hover:opacity-[0.9] dark:text-white">
                     Projects
                 </Link>
 

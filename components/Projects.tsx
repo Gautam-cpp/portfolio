@@ -71,7 +71,7 @@ export default function Projects() {
         Projects
       </h2>
 
-      <div className="px-4 lg:w-4xl max-w-full" style={{ opacity: 1, transform: "none" }}>
+      <div className="w-full max-w-5xl px-4 md:px-8" style={{ opacity: 1, transform: "none" }}>
         {PROJECTS.map((project, index) => (
           <div
             key={index}
@@ -80,7 +80,7 @@ export default function Projects() {
           >
             {/* Project Image */}
             <div className="relative flex-1 overflow-visible ">
-              <div className="lg:absolute lg:top-20 lg:right-[-55%] w-full h-40 sm:h-80 md:h-96 lg:w-[167%] lg:h-[22rem] cursor-pointer">
+              <div className="lg:absolute lg:top-20 lg:right-[-55%] w-full h-48 sm:h-80 md:h-96 lg:w-[167%] lg:h-[22rem] cursor-pointer">
                 <Image
                   width={1000}
                   height={1000}
@@ -92,7 +92,7 @@ export default function Projects() {
             </div>
 
             {/* Project Info */}
-            <div className=" flex flex-1 flex-col p-4 md:p-8 h-96 peer-hover:blur-sm transition-all duration-500">
+            <div className=" flex flex-1 flex-col p-4 md:p-8 h-auto min-h-fit lg:h-96 peer-hover:blur-sm transition-all duration-500">
               <h3 className="text-xl md:text-3xl border-b border-neutral-200 dark:border-neutral-600 pb-2 font-semibold">
                 {project.title}
               </h3>
@@ -126,7 +126,7 @@ export default function Projects() {
               </div>
 
               {/* Links */}
-              <div className="flex gap-4 mt-5">
+              <div className="flex flex-wrap gap-3 sm:gap-4 mt-5">
                 <a
                   href={project.links.github}
                   target="_blank"

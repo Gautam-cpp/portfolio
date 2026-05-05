@@ -81,7 +81,7 @@ export default function Contact() {
                     viewport={{ once: true }}
                     className="space-y-8"
                 >
-                    <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-md leading-relaxed">
+                    <p className="text-base md:text-lg text-neutral-600 dark:text-neutral-400 max-w-md leading-relaxed">
                         I'm Gautam - a full-stack developer, freelancer & problem solver. Thanks for checking out my site!
                     </p>
 

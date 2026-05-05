@@ -85,15 +85,15 @@ export default function WorkExperience() {
 
                             {/* Content Card */}
                             <div className="flex-1 pl-8 md:pl-12">
-                                <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-6 shadow-sm hover:shadow-md transition-shadow relative z-0">
+                                <div className="bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-2xl p-4 md:p-6 shadow-sm hover:shadow-md transition-shadow relative z-0">
 
                                     {/* Header: Role & Company */}
                                     <div className="flex flex-col sm:flex-row justify-between items-start gap-2 mb-4">
                                         <div>
-                                            <h3 className="text-xl font-bold text-neutral-900 dark:text-neutral-100">
+                                            <h3 className="text-lg sm:text-xl font-bold text-neutral-900 dark:text-neutral-100">
                                                 {job.role}
                                             </h3>
-                                            <p className="text-blue-600 dark:text-blue-400 font-medium">
+                                            <p className="text-sm sm:text-base text-blue-600 dark:text-blue-400 font-medium">
                                                 {job.company}
                                             </p>
                                         </div>
@@ -113,7 +113,7 @@ export default function WorkExperience() {
                                     {/* Description List */}
                                     <ul className="mb-6 space-y-2">
                                         {job.description.map((item, idx) => (
-                                            <li key={idx} className="flex gap-2 text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">
+                                            <li key={idx} className="flex gap-2 text-xs sm:text-sm text-neutral-600 dark:text-neutral-300 leading-relaxed">
                                                 <span className="text-blue-600 dark:text-blue-500 mt-1.5 text-[10px]">•</span>
                                                 <span>{item}</span>
                                             </li>

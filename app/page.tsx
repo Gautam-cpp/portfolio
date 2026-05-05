@@ -14,7 +14,7 @@ import { BrandLogo } from "@/components/ui/brand-logo";
 export default function Home() {
   return (
     <>
-      <Navbar className="top-2" />
+      <Navbar className="top-6 md:top-2" />
       <BrandLogo />
       <Hero />
       <MyWorld />

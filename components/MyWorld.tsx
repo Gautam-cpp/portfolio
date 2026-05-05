@@ -51,7 +51,7 @@ export function MyWorld() {
                     <h2 className="text-3xl font-bold">My <span className="text-purple-600 dark:text-purple-500">World</span></h2>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-3 gap-20">
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-20">
                     {/* Card 1: Profile */}
                     <div className="relative group overflow-hidden rounded-3xl bg-amber-400 h-[400px] md:h-[450px] flex items-center justify-center shadow-xl">
                         <div className="absolute inset-0 bg-gradient-to-tr from-amber-500/20 to-transparent pointer-events-none" />
