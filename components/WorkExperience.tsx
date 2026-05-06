@@ -1,6 +1,30 @@
-import { Calendar, MapPin, Github, ExternalLink } from "lucide-react";
+import { Calendar, MapPin } from "lucide-react";
 
 const WORK_EXPERIENCE = [
+    {
+    role: "Full-Stack Developer (FREELANCING)",
+    company: "ApniEstate",
+    period: "DEC 2025 - FEB 2026",
+    location: "Remote",
+    description: [
+        "Built a premium real estate marketplace connecting buyers, sellers, and service providers in a unified ecosystem.",
+        "Developed scalable frontend architecture using React, Vite, Tailwind CSS, and Framer Motion for a modern responsive experience.",
+        "Engineered backend APIs with Node.js and Express for property listings, authentication, vendor services, and booking workflows.",
+        "Designed MongoDB data models for properties, users, vendors, and service management with optimized query performance.",
+        "Integrated ImageKit for cloud-based media storage and implemented secure JWT authentication with role-based access control.",
+        "Implemented utility services including email notifications, toast-based UX feedback, and API communication handling.",
+    ],
+    techStack: [
+        "React",
+        "Tailwind CSS",
+        "Framer Motion",
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "ImageKit",
+        "Nodemailer",
+    ]
+},
     {
         role: "Full-Stack Engineer(startup)",
         company: "WebiBook",
@@ -20,11 +44,7 @@ const WORK_EXPERIENCE = [
             "NextAuth",
             "Redis",
 
-        ],
-        links: {
-            github: "#",
-            live: "#",
-        },
+        ]
     }
     ,
     {
@@ -44,11 +64,7 @@ const WORK_EXPERIENCE = [
             "NLP",
             "Vector Embeddings",
             "Docker",
-        ],
-        links: {
-            github: "#",
-            live: "#",
-        },
+        ]
     }
 
 ];
@@ -133,23 +149,6 @@ export default function WorkExperience() {
                                     </div>
 
                                     {/* Action Buttons */}
-                                    <div className="flex gap-3">
-                                        <a
-                                            href={job.links.github}
-                                            className="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors text-neutral-700 dark:text-neutral-300"
-                                            aria-label="View Github"
-                                        >
-                                            <Github className="h-4 w-4" />
-                                        </a>
-                                        <a
-                                            href={job.links.live}
-                                            className="p-2 rounded-lg bg-neutral-100 dark:bg-neutral-800 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-colors text-neutral-700 dark:text-neutral-300"
-                                            aria-label="View Live Project"
-                                        >
-                                            <ExternalLink className="h-4 w-4" />
-                                        </a>
-                                    </div>
-
                                 </div>
                             </div>
                         </div>

@@ -3,9 +3,6 @@ import React, { useEffect, useRef, useState } from "react";
 import createGlobe from "cobe";
 import { Github, Instagram, Linkedin, Youtube, Globe } from "lucide-react";
 import Image from "next/image";
-import { cn } from "@/lib/utils";
-
-import { BackgroundRippleEffect } from "@/components/ui/background-ripple-effect";
 
 export function MyWorld() {
     const canvasRef = useRef<HTMLCanvasElement>(null);

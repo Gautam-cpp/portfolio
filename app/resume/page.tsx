@@ -3,10 +3,14 @@
 import { Navbar } from "@/components/navbar";
 import { BackgroundRippleEffect } from "@/components/ui/background-ripple-effect";
 import { Download, ArrowLeft } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
+import dynamic from 'next/dynamic';
 
-const RESUME_URL = "https://d3dma4600uqkvn.cloudfront.net/uploads/webinars/screenshot-2026-01-31_18-00-06.png";
+const ResumeViewer = dynamic(() => import('@/components/resume-viewer'), {
+    ssr: false,
+});
+
+const RESUME_URL = "https://i.ibb.co/8nzKTKYF/resume.png";
 
 export default function ResumePage() {
     return (
@@ -41,14 +45,7 @@ export default function ResumePage() {
                 {/* Resume Viewer */}
                 <div className="relative w-full max-w-4xl bg-white shadow-2xl rounded-sm overflow-hidden border border-neutral-200 dark:border-neutral-800">
                     <div className="aspect-[1/1.414] w-full relative">
-                        <Image
-                            src={RESUME_URL}
-                            alt="Gautam Prajapat Resume"
-                            fill
-                            className="object-contain"
-                            priority
-                            unoptimized
-                        />
+                        <ResumeViewer />
                     </div>
                 </div>
 

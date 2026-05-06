@@ -41,7 +41,7 @@ export function Navbar({ className }: { className?: string }) {
                         <ProductItem
                             title=""
                             href="/resume"
-                            src="https://d3dma4600uqkvn.cloudfront.net/uploads/webinars/screenshot-2026-01-31_18-00-06.png"
+                            src="https://i.ibb.co/8nzKTKYF/resume.png"
                             description=""
                         />
 
@@ -51,17 +51,17 @@ export function Navbar({ className }: { className?: string }) {
                 {mounted && (
                     <button
                         onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
-                        className="relative inline-flex h-6 w-10 items-center rounded-full bg-input transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50"
+                        className="relative inline-flex h-6 w-11 items-center rounded-full bg-neutral-200 dark:bg-neutral-800 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neutral-400 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-50 ml-2"
                     >
                         <span className="sr-only">Toggle theme</span>
                         <span
-                            className={`${theme === "dark" ? "translate-x-4 bg-background" : "translate-x-0 bg-background"
-                                } pointer-events-none block h-5 w-5 rounded-full ring-0 shadow-lg transition-transform`}
+                            className={`${theme === "dark" ? "translate-x-6 bg-neutral-950" : "translate-x-1 bg-white"
+                                } pointer-events-none block h-4 w-4 rounded-full ring-0 shadow-lg transition-transform`}
                         >
                             {theme === "dark" ? (
-                                <Moon className="h-3 w-3 absolute top-1 left-1 text-foreground" />
+                                <Moon className="h-3 w-3 absolute top-0.5 left-0.5 text-white" />
                             ) : (
-                                <Sun className="h-3 w-3 absolute top-1 left-1 text-amber-500" />
+                                <Sun className="h-3 w-3 absolute top-0.5 left-0.5 text-amber-500" />
                             )}
                         </span>
                     </button>
